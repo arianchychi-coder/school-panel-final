@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>داشبورد</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+      body {
+        background-color: #f4f6f9;
+        font-family: "Vazirmatn", sans-serif;
+      }
+
+      .container {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .card {
+        width: 220px; /* 👈 عرض ثابت کارت */
+        border-radius: 15px;
+        align-items: center;
+        text-align: center;
+        transition: all 0.3s ease;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+      }
+
+      .card i {
+        color: #2563eb;
+        font-size: 50px;
+        margin-top: 15px;
+      }
+
+      .card a {
+        text-decoration: none;
+        background-color: #2563eb;
+        color: white;
+        padding: 6px 14px;
+        border-radius: 8px;
+        display: inline-block;
+        transition: 0.2s;
+      }
+
+      .card a:hover {
+        background-color: #1e4fd1;
+      }
+
+      .row {
+        justify-content: center; /* 👈 کارت‌ها وسط‌چین می‌شن */
+        gap: 1.5rem; /* فاصله بین کارت‌ها */
+      }
+
+      @media (max-width: 768px) {
+        .card {
+          width: 90%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="text-center mt-3">
+  <button
+    onclick="window.location.href='/api/dashboard/13/chatbot'"
+    class="btn btn-light border rounded-pill shadow-sm px-4 py-2"
+    style="font-weight: 500; align-items: center; text-align: center;"
+  >
+    chatbot
+    <i class="bi bi-flower3 text-primary ms-2"></i>
+  </button>
+</div>
+
+    <div class="container">
+      <div class="row gap-1">
+        <h2 style="display: flex; justify-content: center; align-items: center; position: relative; top: 35%;">انتخواب نقش</h2>
+        <div class="col-auto">
+          <div class="card" style="width: 50vh;">
+            <i class="bi bi-person"></i>
+            <div class="card-body">
+              <h5 class="card-title">دانش اموزان</h5>
+              <p class="card-text">اطلاعات دانش‌آموزان</p>
+              <a href="/api/dashboard/8/studentsumbitenat">ثبت‌نام</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-auto">
+          <div class="card" style="width: 50vh;">
+            <i class="bi bi-card-checklist"></i>
+            <div class="card-body">
+              <h5 class="card-title">معلم</h5>
+              <p class="card-text">لیست نمره‌دهی دبیران</p>
+              <a href="/api/dashboard/10/teachersumbitnat">مشاهده</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-auto">
+          <div class="card" style="width: 50vh;">
+            <i class="bi bi-book"></i>
+            <div class="card-body">
+              <h5 class="card-title">مدیریت</h5>
+              <p>نمرات دانش‌آموزان</p>
+              <a href="/api/dashboard/11/maneigment">مشاهده</a>
+            </div>
+          </div>
+        </div>
+
+      
+
+      
+
+      
+
+       
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
